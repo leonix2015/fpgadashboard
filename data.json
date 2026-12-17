@@ -1,124 +1,137 @@
 {
- "generated": "2026-12-16T07:47:16-05:00",
- "saved": "2026-12-16T07:48:29-05:00",
+ "generated": "2026-12-17T07:47:12-05:00",
+ "saved": "2026-12-17T07:47:18-05:00",
  "source": "Metricool brand 3827890 (spend); Supermetrics Google Ads, TikTok and Meta (audience)",
  "ranges": {
   "yesterday": {
-   "from": "2026-12-15",
-   "to": "2026-12-15",
+   "from": "2026-12-16",
+   "to": "2026-12-16",
    "meta": [
     {
      "name": "FPGA UGR 2026-2027 - 3rdPhase",
-     "impr": 5853,
-     "clicks": 422,
-     "spend": 60.68
+     "impr": 4196,
+     "clicks": 230,
+     "spend": 42.72
     }
    ],
-   "google": [],
+   "google": [
+    {
+     "name": "FPGA-UG-Youtube-25-26",
+     "impr": 5048,
+     "clicks": 65,
+     "spend": 96.95
+    },
+    {
+     "name": "FPGA-UGR-2526-Search",
+     "impr": 329,
+     "clicks": 38,
+     "spend": 64.72
+    }
+   ],
    "tiktok": [
     {
      "name": "Phase 3 2026-27 TikTok - Apply clicks",
-     "impr": 4871,
-     "clicks": 102,
+     "impr": 3481,
+     "clicks": 84,
      "spend": 45.0
     }
    ]
   },
   "d7": {
-   "from": "2026-12-09",
-   "to": "2026-12-15",
+   "from": "2026-12-10",
+   "to": "2026-12-16",
    "meta": [
     {
      "name": "FPGA UGR 2026-2027 - 3rdPhase",
-     "impr": 41092,
-     "clicks": 3082,
-     "spend": 456.99
+     "impr": 41615,
+     "clicks": 3174,
+     "spend": 428.94
     }
    ],
    "google": [
     {
      "name": "FPGA-UGR-2526-Search",
-     "impr": 1769,
-     "clicks": 190,
-     "spend": 352.28
+     "impr": 2043,
+     "clicks": 218,
+     "spend": 426.5
     },
     {
      "name": "FPGA-UG-Youtube-25-26",
-     "impr": 17977,
-     "clicks": 161,
-     "spend": 338.86
+     "impr": 22439,
+     "clicks": 234,
+     "spend": 424.06
     }
    ],
    "tiktok": [
     {
      "name": "Phase 3 2026-27 TikTok - Apply clicks",
-     "impr": 35630,
-     "clicks": 674,
+     "impr": 34482,
+     "clicks": 667,
      "spend": 315.0
     }
    ]
   },
   "d30": {
-   "from": "2026-11-16",
-   "to": "2026-12-15",
+   "from": "2026-11-17",
+   "to": "2026-12-16",
    "meta": [
     {
      "name": "FPGA UGR 2026-2027 - 3rdPhase",
-     "impr": 59176,
-     "clicks": 4430,
-     "spend": 866.41
+     "impr": 63408,
+     "clicks": 4663,
+     "spend": 909.55
     },
     {
      "name": "FPGA UGR 2026-2027 - 2ndPhase",
-     "impr": 16871,
-     "clicks": 18,
-     "spend": 175.77
+     "impr": 14552,
+     "clicks": 13,
+     "spend": 157.1
     },
     {
      "name": "FPGA UGR 2026-2027",
-     "impr": 141919,
-     "clicks": 7090,
-     "spend": 944.94
+     "impr": 132826,
+     "clicks": 6551,
+     "spend": 892.38
     }
    ],
    "google": [
     {
      "name": "FPGA-UGR-2526-Search",
-     "impr": 10195,
-     "clicks": 829,
-     "spend": 1712.64
+     "impr": 10353,
+     "clicks": 870,
+     "spend": 1782.04
     },
     {
      "name": "FPGA-UG-Youtube-25-26",
-     "impr": 228360,
-     "clicks": 2892,
-     "spend": 1661.0
+     "impr": 224201,
+     "clicks": 2799,
+     "spend": 1757.69
     }
    ],
    "tiktok": [
     {
      "name": "Phase 3 2026-27 TikTok - Apply clicks",
-     "impr": 78404,
-     "clicks": 1378,
-     "spend": 585.0
+     "impr": 81885,
+     "clicks": 1462,
+     "spend": 630.0
     },
     {
      "name": "Phase 2 2026-27 TikTok-only (Intent)",
-     "impr": 701508,
-     "clicks": 4972,
-     "spend": 751.83
+     "impr": 657372,
+     "clicks": 4631,
+     "spend": 707.07
     }
    ]
   },
   "cycle": {
    "from": "2026-08-11",
-   "to": "2026-12-15",
+   "to": "2026-12-16",
    "meta": [
     {
      "name": "FPGA UGR 2026-2027 - 3rdPhase",
-     "impr": 59176,
-     "clicks": 4430,
-     "spend": 866.41
+     "impr": 63408,
+     "clicks": 4663,
+     "spend": 909.55
     },
     {
      "name": "FPGA UGR 2026-2027 - 2ndPhase",
@@ -136,23 +149,23 @@
    "google": [
     {
      "name": "FPGA-UG-Youtube-25-26",
-     "impr": 2277330,
-     "clicks": 46371,
-     "spend": 8485.29
+     "impr": 2284806,
+     "clicks": 46477,
+     "spend": 8634.13
     },
     {
      "name": "FPGA-UGR-2526-Search",
-     "impr": 65755,
-     "clicks": 9532,
-     "spend": 5903.37
+     "impr": 66337,
+     "clicks": 9595,
+     "spend": 6032.09
     }
    ],
    "tiktok": [
     {
      "name": "Phase 3 2026-27 TikTok - Apply clicks",
-     "impr": 78404,
-     "clicks": 1378,
-     "spend": 585.0
+     "impr": 81885,
+     "clicks": 1462,
+     "spend": 630.0
     },
     {
      "name": "Phase 2 2026-27 TikTok-only (Intent)",
