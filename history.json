@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T07:48:44-05:00",
+  "updatedAt": "2026-12-21T07:48:42-05:00",
   "snapshots": [
     {
       "weekEnding": "2026-10-11",
@@ -519,6 +519,58 @@
           "clicks": 4042,
           "cpc": 0.3977,
           "ctr": 3.9873
+        }
+      }
+    },
+    {
+      "weekEnding": "2026-12-20",
+      "range": {
+        "from": "2026-12-14",
+        "to": "2026-12-20"
+      },
+      "capturedAt": "2026-12-21T07:48:42-05:00",
+      "platforms": {
+        "meta": {
+          "spend": 430.81,
+          "impressions": 36264,
+          "clicks": 1557,
+          "cpc": 0.2767,
+          "ctr": 4.2935
+        },
+        "search": {
+          "spend": 366.09,
+          "impressions": 2066,
+          "clicks": 193,
+          "cpc": 1.8968,
+          "ctr": 9.3417
+        },
+        "youtube": {
+          "spend": 809.28,
+          "impressions": 42192,
+          "clicks": 494,
+          "cpc": 1.6382,
+          "ctr": 1.1708
+        },
+        "googleTotal": {
+          "spend": 1175.37,
+          "impressions": 44258,
+          "clicks": 687,
+          "cpc": 1.7109,
+          "ctr": 1.5523
+        },
+        "tiktok": {
+          "spend": 315,
+          "impressions": 21169,
+          "clicks": 615,
+          "cpc": 0.5122,
+          "ctr": 2.9052
+        },
+        "all": {
+          "spend": 1921.18,
+          "impressions": 101691,
+          "clicks": 2859,
+          "cpc": 0.672,
+          "ctr": 2.8115
         }
       }
     }
