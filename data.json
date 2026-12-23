@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-23T07:47:25-05:00",
- "saved": "2026-12-23T07:47:31-05:00",
+ "saved": "2026-12-23T07:48:42-05:00",
  "source": "Metricool brand 3827890 (spend); Supermetrics Google Ads, TikTok and Meta (audience)",
  "ranges": {
   "yesterday": {
@@ -189,663 +189,663 @@
   }
  },
  "aud": {
-  "from": "2026-11-22",
-  "to": "2026-12-21",
-  "saved": "2026-12-22T07:49:04-05:00",
+  "from": "2026-11-23",
+  "to": "2026-12-22",
+  "saved": "2026-12-23T07:48:34-05:00",
   "c1": [
    {
     "name": "Toronto",
-    "impr": 59176,
-    "clicks": 805,
-    "spend": 789.39
+    "impr": 59426,
+    "clicks": 780,
+    "spend": 826.77
    },
    {
     "name": "Ottawa",
-    "impr": 27904,
-    "clicks": 749,
-    "spend": 1333.96
+    "impr": 28153,
+    "clicks": 750,
+    "spend": 1349.03
    },
    {
     "name": "Brampton",
-    "impr": 18169,
-    "clicks": 243,
-    "spend": 248.1
+    "impr": 18273,
+    "clicks": 231,
+    "spend": 263.35
    },
    {
     "name": "Mississauga",
-    "impr": 13582,
-    "clicks": 173,
-    "spend": 198.74
+    "impr": 13739,
+    "clicks": 172,
+    "spend": 208.38
    },
    {
     "name": "Hamilton",
-    "impr": 8258,
-    "clicks": 99,
-    "spend": 115.65
+    "impr": 8214,
+    "clicks": 96,
+    "spend": 119.2
    },
    {
     "name": "London",
-    "impr": 7285,
-    "clicks": 98,
-    "spend": 114.71
+    "impr": 7232,
+    "clicks": 93,
+    "spend": 116.12
    },
    {
     "name": "Windsor",
-    "impr": 4418,
-    "clicks": 75,
-    "spend": 51.24
+    "impr": 4420,
+    "clicks": 78,
+    "spend": 52.93
    },
    {
     "name": "Kitchener",
-    "impr": 4248,
+    "impr": 4280,
     "clicks": 62,
-    "spend": 66.01
+    "spend": 69.91
    },
    {
     "name": "Vaughan",
-    "impr": 4182,
-    "clicks": 51,
-    "spend": 52.2
+    "impr": 4149,
+    "clicks": 50,
+    "spend": 52.94
    },
    {
     "name": "Markham",
-    "impr": 3598,
-    "clicks": 38,
-    "spend": 41.77
+    "impr": 3535,
+    "clicks": 33,
+    "spend": 41.53
    },
    {
     "name": "Oshawa",
-    "impr": 2924,
-    "clicks": 36,
-    "spend": 34.72
+    "impr": 2895,
+    "clicks": 37,
+    "spend": 35.63
    },
    {
     "name": "Waterloo",
-    "impr": 2268,
-    "clicks": 36,
-    "spend": 39.84
+    "impr": 2252,
+    "clicks": 31,
+    "spend": 40.55
    },
    {
     "name": "Oakville",
-    "impr": 2255,
-    "clicks": 22,
-    "spend": 30.31
+    "impr": 2206,
+    "clicks": 20,
+    "spend": 31.97
    },
    {
     "name": "Richmond Hill",
-    "impr": 2200,
-    "clicks": 26,
-    "spend": 20.71
+    "impr": 2198,
+    "clicks": 27,
+    "spend": 21.91
    },
    {
     "name": "Milton",
-    "impr": 2037,
-    "clicks": 30,
-    "spend": 30.99
+    "impr": 2009,
+    "clicks": 27,
+    "spend": 28.76
    }
   ],
   "gg": [
    {
     "name": "Male",
-    "impr": 112252,
-    "clicks": 1522,
-    "spend": 1570.58
+    "impr": 111630,
+    "clicks": 1459,
+    "spend": 1618.77
    },
    {
     "name": "Female",
-    "impr": 101215,
-    "clicks": 1650,
-    "spend": 2146.69
+    "impr": 101545,
+    "clicks": 1634,
+    "spend": 2208.3
    },
    {
     "name": "Unknown",
-    "impr": 6815,
-    "clicks": 277,
-    "spend": 468.48
+    "impr": 6763,
+    "clicks": 278,
+    "spend": 467.19
    }
   ],
   "gt": [
    {
     "name": "Male",
-    "impr": 280299,
-    "clicks": 2758,
-    "spend": 709.56
+    "impr": 256829,
+    "clicks": 2629,
+    "spend": 709.6
    },
    {
     "name": "Female",
-    "impr": 238325,
-    "clicks": 2221,
-    "spend": 616.0
+    "impr": 217650,
+    "clicks": 2124,
+    "spend": 614.96
    },
    {
     "name": "Unknown",
-    "impr": 2526,
-    "clicks": 32,
-    "spend": 11.63
+    "impr": 2445,
+    "clicks": 31,
+    "spend": 12.63
    }
   ],
   "gm": [
    {
     "name": "Male",
-    "impr": 103882,
-    "clicks": 3752,
-    "spend": 1066.18
+    "impr": 98767,
+    "clicks": 3447,
+    "spend": 1057.23
    },
    {
     "name": "Female",
-    "impr": 78535,
-    "clicks": 4285,
-    "spend": 889.16
+    "impr": 78797,
+    "clicks": 4233,
+    "spend": 911.95
    },
    {
     "name": "Unknown",
-    "impr": 6750,
-    "clicks": 146,
-    "spend": 39.75
+    "impr": 6678,
+    "clicks": 139,
+    "spend": 40.09
    }
   ],
   "tot": [
    {
     "name": "Ontario",
-    "impr": 220282,
-    "clicks": 3449,
-    "spend": 4185.74
+    "impr": 219938,
+    "clicks": 3371,
+    "spend": 4294.26
    }
   ]
  },
  "auds": {
   "yesterday": {
-   "from": "2026-12-21",
-   "to": "2026-12-21",
-   "saved": "2026-12-22T07:49:04-05:00",
+   "from": "2026-12-22",
+   "to": "2026-12-22",
+   "saved": "2026-12-23T07:48:34-05:00",
    "c1": [
     {
      "name": "Toronto",
-     "impr": 3085,
-     "clicks": 38,
-     "spend": 51.63
+     "impr": 3130,
+     "clicks": 33,
+     "spend": 54.22
     },
     {
      "name": "Ottawa",
-     "impr": 1289,
-     "clicks": 33,
-     "spend": 51.55
+     "impr": 1161,
+     "clicks": 38,
+     "spend": 53.84
     },
     {
      "name": "Brampton",
-     "impr": 1077,
-     "clicks": 10,
-     "spend": 19.35
+     "impr": 1087,
+     "clicks": 8,
+     "spend": 20.28
     },
     {
      "name": "Mississauga",
-     "impr": 829,
-     "clicks": 8,
-     "spend": 13.77
+     "impr": 798,
+     "clicks": 11,
+     "spend": 13.07
     },
     {
      "name": "Hamilton",
-     "impr": 388,
-     "clicks": 3,
-     "spend": 6.62
+     "impr": 409,
+     "clicks": 4,
+     "spend": 7.22
     },
     {
      "name": "London",
-     "impr": 351,
-     "clicks": 6,
-     "spend": 7.25
-    },
-    {
-     "name": "Vaughan",
-     "impr": 217,
-     "clicks": 1,
-     "spend": 2.95
-    },
-    {
-     "name": "Windsor",
-     "impr": 203,
+     "impr": 333,
      "clicks": 3,
-     "spend": 4.87
+     "spend": 6.16
     },
     {
      "name": "Kitchener",
-     "impr": 202,
-     "clicks": 4,
-     "spend": 4.84
+     "impr": 238,
+     "clicks": 0,
+     "spend": 4.94
     },
     {
-     "name": "Oshawa",
-     "impr": 170,
+     "name": "Windsor",
+     "impr": 236,
+     "clicks": 7,
+     "spend": 5.41
+    },
+    {
+     "name": "Vaughan",
+     "impr": 198,
      "clicks": 2,
-     "spend": 2.63
+     "spend": 2.71
     },
     {
      "name": "Markham",
-     "impr": 137,
+     "impr": 146,
+     "clicks": 1,
+     "spend": 1.46
+    },
+    {
+     "name": "Oshawa",
+     "impr": 132,
      "clicks": 2,
-     "spend": 1.43
+     "spend": 1.79
     },
     {
      "name": "Richmond Hill",
-     "impr": 109,
-     "clicks": 0,
-     "spend": 1.73
+     "impr": 96,
+     "clicks": 1,
+     "spend": 1.55
     },
     {
-     "name": "Milton",
-     "impr": 106,
+     "name": "Whitby",
+     "impr": 94,
      "clicks": 2,
-     "spend": 2.72
-    },
-    {
-     "name": "Cambridge",
-     "impr": 95,
-     "clicks": 4,
-     "spend": 1.86
+     "spend": 1.29
     },
     {
      "name": "Ajax",
-     "impr": 94,
+     "impr": 93,
      "clicks": 0,
-     "spend": 2.35
+     "spend": 1.75
+    },
+    {
+     "name": "Oakville",
+     "impr": 88,
+     "clicks": 2,
+     "spend": 2.21
     }
    ],
    "gg": [
     {
      "name": "Female",
-     "impr": 5575,
+     "impr": 5460,
      "clicks": 75,
-     "spend": 124.87
+     "spend": 113.63
     },
     {
      "name": "Male",
-     "impr": 5247,
-     "clicks": 75,
-     "spend": 92.44
+     "impr": 5094,
+     "clicks": 64,
+     "spend": 95.29
     },
     {
      "name": "Unknown",
-     "impr": 197,
-     "clicks": 9,
-     "spend": 12.27
+     "impr": 206,
+     "clicks": 13,
+     "spend": 17.44
     }
    ],
    "gt": [
     {
      "name": "Male",
-     "impr": 987,
+     "impr": 979,
      "clicks": 49,
-     "spend": 19.45
+     "spend": 25.0
     },
     {
      "name": "Female",
-     "impr": 814,
-     "clicks": 36,
-     "spend": 25.16
+     "impr": 797,
+     "clicks": 47,
+     "spend": 18.93
     },
     {
      "name": "Unknown",
-     "impr": 51,
-     "clicks": 2,
-     "spend": 0.39
+     "impr": 44,
+     "clicks": 0,
+     "spend": 1.07
     }
    ],
    "gm": [
     {
-     "name": "Female",
-     "impr": 2515,
-     "clicks": 41,
-     "spend": 39.89
+     "name": "Male",
+     "impr": 2753,
+     "clicks": 47,
+     "spend": 42.57
     },
     {
-     "name": "Male",
-     "impr": 2162,
-     "clicks": 38,
-     "spend": 41.48
+     "name": "Female",
+     "impr": 2642,
+     "clicks": 28,
+     "spend": 40.81
     },
     {
      "name": "Unknown",
-     "impr": 75,
+     "impr": 122,
      "clicks": 2,
-     "spend": 1.2
+     "spend": 1.63
     }
    ],
    "tot": [
     {
      "name": "Ontario",
-     "impr": 11019,
-     "clicks": 159,
-     "spend": 229.58
+     "impr": 10760,
+     "clicks": 152,
+     "spend": 226.36
     }
    ]
   },
   "d7": {
-   "from": "2026-12-15",
-   "to": "2026-12-21",
-   "saved": "2026-12-22T07:49:04-05:00",
+   "from": "2026-12-16",
+   "to": "2026-12-22",
+   "saved": "2026-12-23T07:48:34-05:00",
    "c1": [
     {
      "name": "Toronto",
-     "impr": 18007,
-     "clicks": 241,
-     "spend": 349.26
+     "impr": 20380,
+     "clicks": 260,
+     "spend": 386.59
     },
     {
      "name": "Ottawa",
-     "impr": 7478,
-     "clicks": 213,
-     "spend": 361.17
+     "impr": 8262,
+     "clicks": 229,
+     "spend": 372.59
     },
     {
      "name": "Brampton",
-     "impr": 6262,
-     "clicks": 67,
-     "spend": 135.51
+     "impr": 7098,
+     "clicks": 74,
+     "spend": 148.89
     },
     {
      "name": "Mississauga",
-     "impr": 4494,
-     "clicks": 44,
-     "spend": 84.01
+     "impr": 5098,
+     "clicks": 55,
+     "spend": 94.23
     },
     {
      "name": "Hamilton",
-     "impr": 2271,
-     "clicks": 23,
-     "spend": 45.27
+     "impr": 2587,
+     "clicks": 27,
+     "spend": 49.05
     },
     {
      "name": "London",
-     "impr": 2118,
+     "impr": 2360,
      "clicks": 27,
-     "spend": 40.47
+     "spend": 44.11
     },
     {
      "name": "Kitchener",
-     "impr": 1293,
+     "impr": 1482,
      "clicks": 17,
-     "spend": 31.12
+     "spend": 34.93
     },
     {
      "name": "Windsor",
-     "impr": 1210,
-     "clicks": 21,
-     "spend": 24.66
+     "impr": 1395,
+     "clicks": 25,
+     "spend": 27.12
     },
     {
      "name": "Vaughan",
-     "impr": 1118,
-     "clicks": 13,
-     "spend": 17.61
+     "impr": 1274,
+     "clicks": 15,
+     "spend": 19.96
     },
     {
      "name": "Markham",
-     "impr": 890,
-     "clicks": 7,
-     "spend": 16.47
+     "impr": 999,
+     "clicks": 8,
+     "spend": 17.24
     },
     {
      "name": "Oshawa",
-     "impr": 860,
+     "impr": 952,
      "clicks": 12,
-     "spend": 15.0
-    },
-    {
-     "name": "Waterloo",
-     "impr": 571,
-     "clicks": 15,
-     "spend": 17.39
+     "spend": 15.62
     },
     {
      "name": "Richmond Hill",
-     "impr": 565,
-     "clicks": 5,
-     "spend": 9.13
+     "impr": 646,
+     "clicks": 6,
+     "spend": 10.59
+    },
+    {
+     "name": "Waterloo",
+     "impr": 642,
+     "clicks": 11,
+     "spend": 9.71
     },
     {
      "name": "Ajax",
-     "impr": 561,
+     "impr": 635,
      "clicks": 10,
-     "spend": 13.99
+     "spend": 15.51
     },
     {
      "name": "Milton",
-     "impr": 540,
-     "clicks": 10,
-     "spend": 14.06
+     "impr": 598,
+     "clicks": 9,
+     "spend": 16.23
     }
    ],
    "gg": [
     {
      "name": "Male",
-     "impr": 30955,
-     "clicks": 396,
-     "spend": 576.36
+     "impr": 34751,
+     "clicks": 434,
+     "spend": 639.21
     },
     {
      "name": "Female",
-     "impr": 30335,
-     "clicks": 481,
-     "spend": 849.28
+     "impr": 34519,
+     "clicks": 522,
+     "spend": 889.59
     },
     {
      "name": "Unknown",
-     "impr": 1622,
-     "clicks": 69,
-     "spend": 99.17
+     "impr": 1716,
+     "clicks": 77,
+     "spend": 106.42
     }
    ],
    "gt": [
     {
      "name": "Male",
-     "impr": 10509,
-     "clicks": 329,
-     "spend": 150.97
+     "impr": 8790,
+     "clicks": 321,
+     "spend": 153.17
     },
     {
      "name": "Female",
-     "impr": 8163,
-     "clicks": 275,
-     "spend": 161.25
+     "impr": 6835,
+     "clicks": 278,
+     "spend": 158.35
     },
     {
      "name": "Unknown",
-     "impr": 346,
-     "clicks": 9,
-     "spend": 2.78
+     "impr": 342,
+     "clicks": 8,
+     "spend": 3.48
     }
    ],
    "gm": [
     {
      "name": "Female",
-     "impr": 17183,
-     "clicks": 565,
-     "spend": 236.6
+     "impr": 16380,
+     "clicks": 335,
+     "spend": 242.59
     },
     {
      "name": "Male",
-     "impr": 14343,
-     "clicks": 326,
-     "spend": 209.78
+     "impr": 14767,
+     "clicks": 258,
+     "spend": 227.26
     },
     {
      "name": "Unknown",
-     "impr": 4336,
-     "clicks": 46,
-     "spend": 15.62
+     "impr": 4348,
+     "clicks": 38,
+     "spend": 16.03
     }
    ],
    "tot": [
     {
      "name": "Ontario",
-     "impr": 62912,
-     "clicks": 946,
-     "spend": 1524.81
+     "impr": 70986,
+     "clicks": 1033,
+     "spend": 1635.22
     }
    ]
   },
   "d30": {
-   "from": "2026-11-22",
-   "to": "2026-12-21",
-   "saved": "2026-12-22T07:49:04-05:00",
+   "from": "2026-11-23",
+   "to": "2026-12-22",
+   "saved": "2026-12-23T07:48:34-05:00",
    "c1": [
     {
      "name": "Toronto",
-     "impr": 59176,
-     "clicks": 805,
-     "spend": 789.39
+     "impr": 59426,
+     "clicks": 780,
+     "spend": 826.77
     },
     {
      "name": "Ottawa",
-     "impr": 27904,
-     "clicks": 749,
-     "spend": 1333.96
+     "impr": 28153,
+     "clicks": 750,
+     "spend": 1349.03
     },
     {
      "name": "Brampton",
-     "impr": 18169,
-     "clicks": 243,
-     "spend": 248.1
+     "impr": 18273,
+     "clicks": 231,
+     "spend": 263.35
     },
     {
      "name": "Mississauga",
-     "impr": 13582,
-     "clicks": 173,
-     "spend": 198.74
+     "impr": 13739,
+     "clicks": 172,
+     "spend": 208.38
     },
     {
      "name": "Hamilton",
-     "impr": 8258,
-     "clicks": 99,
-     "spend": 115.65
+     "impr": 8214,
+     "clicks": 96,
+     "spend": 119.2
     },
     {
      "name": "London",
-     "impr": 7285,
-     "clicks": 98,
-     "spend": 114.71
+     "impr": 7232,
+     "clicks": 93,
+     "spend": 116.12
     },
     {
      "name": "Windsor",
-     "impr": 4418,
-     "clicks": 75,
-     "spend": 51.24
+     "impr": 4420,
+     "clicks": 78,
+     "spend": 52.93
     },
     {
      "name": "Kitchener",
-     "impr": 4248,
+     "impr": 4280,
      "clicks": 62,
-     "spend": 66.01
+     "spend": 69.91
     },
     {
      "name": "Vaughan",
-     "impr": 4182,
-     "clicks": 51,
-     "spend": 52.2
+     "impr": 4149,
+     "clicks": 50,
+     "spend": 52.94
     },
     {
      "name": "Markham",
-     "impr": 3598,
-     "clicks": 38,
-     "spend": 41.77
+     "impr": 3535,
+     "clicks": 33,
+     "spend": 41.53
     },
     {
      "name": "Oshawa",
-     "impr": 2924,
-     "clicks": 36,
-     "spend": 34.72
+     "impr": 2895,
+     "clicks": 37,
+     "spend": 35.63
     },
     {
      "name": "Waterloo",
-     "impr": 2268,
-     "clicks": 36,
-     "spend": 39.84
+     "impr": 2252,
+     "clicks": 31,
+     "spend": 40.55
     },
     {
      "name": "Oakville",
-     "impr": 2255,
-     "clicks": 22,
-     "spend": 30.31
+     "impr": 2206,
+     "clicks": 20,
+     "spend": 31.97
     },
     {
      "name": "Richmond Hill",
-     "impr": 2200,
-     "clicks": 26,
-     "spend": 20.71
+     "impr": 2198,
+     "clicks": 27,
+     "spend": 21.91
     },
     {
      "name": "Milton",
-     "impr": 2037,
-     "clicks": 30,
-     "spend": 30.99
+     "impr": 2009,
+     "clicks": 27,
+     "spend": 28.76
     }
    ],
    "gg": [
     {
      "name": "Male",
-     "impr": 112252,
-     "clicks": 1522,
-     "spend": 1570.58
+     "impr": 111630,
+     "clicks": 1459,
+     "spend": 1618.77
     },
     {
      "name": "Female",
-     "impr": 101215,
-     "clicks": 1650,
-     "spend": 2146.69
+     "impr": 101545,
+     "clicks": 1634,
+     "spend": 2208.3
     },
     {
      "name": "Unknown",
-     "impr": 6815,
-     "clicks": 277,
-     "spend": 468.48
+     "impr": 6763,
+     "clicks": 278,
+     "spend": 467.19
     }
    ],
    "gt": [
     {
      "name": "Male",
-     "impr": 280299,
-     "clicks": 2758,
-     "spend": 709.56
+     "impr": 256829,
+     "clicks": 2629,
+     "spend": 709.6
     },
     {
      "name": "Female",
-     "impr": 238325,
-     "clicks": 2221,
-     "spend": 616.0
+     "impr": 217650,
+     "clicks": 2124,
+     "spend": 614.96
     },
     {
      "name": "Unknown",
-     "impr": 2526,
-     "clicks": 32,
-     "spend": 11.63
+     "impr": 2445,
+     "clicks": 31,
+     "spend": 12.63
     }
    ],
    "gm": [
     {
      "name": "Male",
-     "impr": 103882,
-     "clicks": 3752,
-     "spend": 1066.18
+     "impr": 98767,
+     "clicks": 3447,
+     "spend": 1057.23
     },
     {
      "name": "Female",
-     "impr": 78535,
-     "clicks": 4285,
-     "spend": 889.16
+     "impr": 78797,
+     "clicks": 4233,
+     "spend": 911.95
     },
     {
      "name": "Unknown",
-     "impr": 6750,
-     "clicks": 146,
-     "spend": 39.75
+     "impr": 6678,
+     "clicks": 139,
+     "spend": 40.09
     }
    ],
    "tot": [
     {
      "name": "Ontario",
-     "impr": 220282,
-     "clicks": 3449,
-     "spend": 4185.74
+     "impr": 219938,
+     "clicks": 3371,
+     "spend": 4294.26
     }
    ]
   }
