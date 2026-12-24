@@ -1,137 +1,124 @@
 {
- "generated": "2026-12-23T07:47:25-05:00",
- "saved": "2026-12-23T07:48:42-05:00",
+ "generated": "2026-12-24T07:47:26-05:00",
+ "saved": "2026-12-24T07:47:35-05:00",
  "source": "Metricool brand 3827890 (spend); Supermetrics Google Ads, TikTok and Meta (audience)",
  "ranges": {
   "yesterday": {
-   "from": "2026-12-22",
-   "to": "2026-12-22",
+   "from": "2026-12-23",
+   "to": "2026-12-23",
    "meta": [
     {
      "name": "FPGA UGR 2026-2027 - 3rdPhase",
-     "impr": 5512,
-     "clicks": 116,
-     "spend": 84.93
+     "impr": 3514,
+     "clicks": 88,
+     "spend": 54.38
     }
    ],
-   "google": [
-    {
-     "name": "FPGA-UG-Youtube-25-26",
-     "impr": 10020,
-     "clicks": 111,
-     "spend": 164.56
-    },
-    {
-     "name": "FPGA-UGR-2526-Search",
-     "impr": 197,
-     "clicks": 31,
-     "spend": 45.96
-    }
-   ],
+   "google": [],
    "tiktok": [
     {
      "name": "Phase 3 2026-27 TikTok - Apply clicks",
-     "impr": 1823,
-     "clicks": 96,
+     "impr": 2614,
+     "clicks": 78,
      "spend": 45.0
     }
    ]
   },
   "d7": {
-   "from": "2026-12-16",
-   "to": "2026-12-22",
+   "from": "2026-12-17",
+   "to": "2026-12-23",
    "meta": [
     {
      "name": "FPGA UGR 2026-2027 - 3rdPhase",
-     "impr": 35490,
-     "clicks": 816,
-     "spend": 485.8
+     "impr": 34813,
+     "clicks": 674,
+     "spend": 497.52
     }
    ],
    "google": [
     {
      "name": "FPGA-UG-Youtube-25-26",
-     "impr": 68132,
-     "clicks": 788,
-     "spend": 1217.94
+     "impr": 59295,
+     "clicks": 678,
+     "spend": 1047.57
     },
     {
      "name": "FPGA-UGR-2526-Search",
-     "impr": 2314,
-     "clicks": 235,
-     "spend": 401.48
+     "impr": 1954,
+     "clicks": 191,
+     "spend": 330.3
     }
    ],
    "tiktok": [
     {
      "name": "Phase 3 2026-27 TikTok - Apply clicks",
-     "impr": 15970,
-     "clicks": 607,
+     "impr": 15103,
+     "clicks": 601,
      "spend": 315.0
     }
    ]
   },
   "d30": {
-   "from": "2026-11-23",
-   "to": "2026-12-22",
+   "from": "2026-11-24",
+   "to": "2026-12-23",
    "meta": [
     {
      "name": "FPGA UGR 2026-2027 - 3rdPhase",
-     "impr": 94704,
-     "clicks": 5249,
-     "spend": 1352.74
+     "impr": 98226,
+     "clicks": 5337,
+     "spend": 1407.2
     },
     {
      "name": "FPGA UGR 2026-2027 - 2ndPhase",
-     "impr": 8992,
-     "clicks": 6,
-     "spend": 99.6
+     "impr": 7937,
+     "clicks": 5,
+     "spend": 89.17
     },
     {
      "name": "FPGA UGR 2026-2027",
-     "impr": 80541,
-     "clicks": 3518,
-     "spend": 556.86
+     "impr": 71093,
+     "clicks": 3028,
+     "spend": 497.55
     }
    ],
    "google": [
     {
      "name": "FPGA-UG-Youtube-25-26",
-     "impr": 209841,
-     "clicks": 2478,
-     "spend": 2527.6
+     "impr": 199858,
+     "clicks": 2308,
+     "spend": 2470.54
     },
     {
      "name": "FPGA-UGR-2526-Search",
-     "impr": 9557,
-     "clicks": 883,
-     "spend": 1750.86
+     "impr": 9244,
+     "clicks": 849,
+     "spend": 1686.28
     }
    ],
    "tiktok": [
     {
      "name": "Phase 3 2026-27 TikTok - Apply clicks",
-     "impr": 94374,
-     "clicks": 1985,
-     "spend": 900.0
+     "impr": 96988,
+     "clicks": 2063,
+     "spend": 945.0
     },
     {
      "name": "Phase 2 2026-27 TikTok-only (Intent)",
-     "impr": 382550,
-     "clicks": 2799,
-     "spend": 437.19
+     "impr": 342835,
+     "clicks": 2511,
+     "spend": 392.19
     }
    ]
   },
   "cycle": {
    "from": "2026-08-11",
-   "to": "2026-12-22",
+   "to": "2026-12-23",
    "meta": [
     {
      "name": "FPGA UGR 2026-2027 - 3rdPhase",
-     "impr": 94704,
-     "clicks": 5249,
-     "spend": 1352.74
+     "impr": 98226,
+     "clicks": 5337,
+     "spend": 1407.2
     },
     {
      "name": "FPGA UGR 2026-2027 - 2ndPhase",
@@ -163,9 +150,9 @@
    "tiktok": [
     {
      "name": "Phase 3 2026-27 TikTok - Apply clicks",
-     "impr": 94374,
-     "clicks": 1985,
-     "spend": 900.0
+     "impr": 96988,
+     "clicks": 2063,
+     "spend": 945.0
     },
     {
      "name": "Phase 2 2026-27 TikTok-only (Intent)",
